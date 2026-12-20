@@ -8,6 +8,7 @@
     <a href="#getting-started">Getting Started</a> •
     <a href="#community-hub">Community Hub</a> •
     <a href="#installation">Installation</a>
+    • <a href="https://sparkyniner.github.io/skiplight/"><strong>Try Skiplight ↗</strong></a>
   </p>
   <p align="center">
     <a href="https://www.linkedin.com/in/sairaj-balaji-7295b2246/"><img src="https://img.shields.io/badge/LinkedIn-Sairaj%20Balaji-0A66C2?logo=linkedin" alt="LinkedIn"></a>
